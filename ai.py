@@ -2,7 +2,7 @@ import json
 import os
 from pathlib import Path
 
-DOCUMENTS_DIR = Path(__file__).resolve().parent / "Documents"
+DOCUMENTS_DIR = Path(__file__).resolve().parent / "documents"
 
 if not DOCUMENTS_DIR.exists():
     raise FileNotFoundError(
